@@ -80,4 +80,37 @@ Login with:
 | Downloaded wrong ISO | ARM64 version downloaded by mistake | Re-downloaded the standard x86_64 ISO |
 | No boot menu on F12 | Secure Boot blocking USB | Disabled Secure Boot in BIOS |
 
+## Step 6 — Post Installation Setup
 
+After logging into the web UI for the first time, I ran a 
+community post-install script in the Proxmox shell to configure 
+the repositories and remove the subscription nag.
+
+The script handles:
+- Disabling the Enterprise Repository (requires a paid subscription)
+- Enabling the No-Subscription Repository (free, community use)
+- Removing the subscription nag popup on login
+- Updating Proxmox VE to the latest packages
+- Rebooting the system
+
+### How to Run It
+
+1. In the Proxmox web UI, click on your node name in the left panel
+2. Click **Shell**
+3. Paste and run:
+
+```bash
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh)"
+```
+
+4. Follow the prompts — accept the recommended options
+5. The script will update Proxmox and reboot when done
+
+> Script source: https://community-scripts.github.io/ProxmoxVE/
+> Always review a community script before running it on your system.
+
+### Why This Matters
+Without this step, Proxmox shows a subscription nag on every 
+login and the enterprise repo causes update errors since it 
+requires a paid licence. This script fixes both issues and 
+ensures the system is fully up to date before building on it.

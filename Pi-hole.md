@@ -83,10 +83,10 @@ Control Panel → Network Connections → WiFi → IPv4 Properties
 ## Issues I Ran Into
 
 ### Gravity database corrupted
-Running `pihole -g` to update blocklists failed with a database
+Updating blocklists failed with a database
 corruption error.
 
-**Cause:** The tteck script creates a 2GB container by default.
+**Cause:** I added too many blocked-lists in pihole which consumed a lot of disk space. The tteck script creates a 2GB container by default.
 Pi-hole's gravity database needs more space to rebuild during updates.
 
 **Fix:**

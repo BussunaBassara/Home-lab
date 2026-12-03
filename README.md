@@ -99,30 +99,43 @@ and how I fixed them.
 
 ## Roadmap
 
-### Phase 1 — Foundation ✅
-- [x] Proxmox VE installed on bare metal
-- [x] Pi-hole + Unbound deployed (LXC)
-- [x] Glance dashboard deployed (LXC)
-- [x] Network DNS configured
+## Roadmap
 
-### Phase 2 — Expanding (In Progress)
-- [ ] Ubuntu Server VM
-- [ ] pfSense VM for full network control
-- [ ] Proxmox backups to external storage
+### Phase 1 — One Machine, A Few Useful Things 
+- [x] Install Proxmox VE on bare metal
+- [x] Deploy LXC containers for lightweight services
+- [x] Pi-hole + Unbound for network-wide DNS filtering
+- [x] Glance dashboard as a homelab start page
+- [ ] Add Tailscale for remote access from anywhere
 
-### Phase 3 — Automation
-- [ ] Ansible for configuration management
-- [ ] Terraform for infrastructure as code
-- [ ] CI/CD pipeline with GitHub Actions
+### Phase 2 — Make the House Use It
+- [ ] Reverse proxy with Caddy (friendly names instead of IP:port)
+- [ ] First Docker applications
+- [ ] AdGuard Home as an alternative DNS option
 
-### Phase 4 — Observability
-- [ ] Grafana + Prometheus monitoring
-- [ ] Alerting for service downtime
+### Phase 3 — Add a Second and Third Node
+- [ ] Proxmox cluster across multiple nodes
+- [ ] k3s (lightweight Kubernetes)
+- [ ] Gitea — self-hosted Git server
+- [ ] ArgoCD — GitOps, deploy what you commit
+- [ ] Prometheus + Grafana + Loki — monitoring and observability
+- [ ] Ansible — patch and manage every machine consistently
 
-### Phase 5 — Advanced
-- [ ] Kubernetes cluster
-- [ ] NAS for centralised storage
-- [ ] VLAN network segmentation
+> Note: Phase 3 is only necessary if you want to learn Kubernetes.
+> Plenty of good labs stop at Phase 2.
+
+### Phase 4 — Local AI
+- [ ] Dedicated node for local AI workloads
+- [ ] Ollama + Open WebUI for running local models
+
+---
+
+### Remote Access Strategy
+
+| Tool | Purpose |
+|------|---------|
+| [Tailscale](https://tailscale.com/) | For me — advertise home network, split DNS, access from anywhere |
+| [Cloudflare Zero Trust](https://www.cloudflare.com/zero-trust/) | For others — publish a service on a subdomain without opening router ports |
 
 ---
 

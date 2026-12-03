@@ -1,6 +1,8 @@
 # Glance Dashboard
 
 ## What is Glance and Why Am I Using It?
+![Glance](images/Glance_home.png)
+![Glance](images/Glance_homelab.png)
 
 Glance is a free, open-source self-hosted dashboard that gives me a single page to monitor everything running in my homelab. Instead of opening multiple browser tabs to check Proxmox, Pi-hole, news feeds and YouTube channels separately, Glance pulls it all into one place.
 

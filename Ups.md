@@ -1,6 +1,7 @@
 # UPS — Power Protection
 
 ## What is a UPS and Why Am I Using It?
+![UPS](images/ups.jpeg)
 
 A UPS (Uninterruptible Power Supply) is a battery backup device that keeps equipment running during a power outage. When the main power cuts, the UPS switches to battery instantly — giving connected devices time to either keep running or shut down cleanly without data loss.
 

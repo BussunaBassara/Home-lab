@@ -1,6 +1,7 @@
 # Pi-hole Setup
 
 ## What is Pi-hole and Why Am I Using It?
+![Pihole Dashboard](images/pihole_dashboard.png)
 
 Pi-hole is a free, open-source network-level ad and tracker blocker.
 Instead of installing an ad blocker on every device separately, Pi-hole

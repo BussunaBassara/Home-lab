@@ -1,6 +1,7 @@
 # Proxmox VE 9.2 Installation
 
 ## What is Proxmox and Why Am I Using It?
+![Proxmox Web UI](images/Proxmox_webUI.png)
 
 Proxmox VE (Virtual Environment) is a free, open-source platform 
 that allows me to run multiple virtual machines and containers on 

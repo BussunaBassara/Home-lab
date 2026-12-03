@@ -1,4 +1,4 @@
-# My_Homelab
+# Home-lab
 
 I have always believed that the best way to learn is by doing. As someone working
 toward a Cloud Infrastructure Engineer role, I wanted to go beyond reading documentation

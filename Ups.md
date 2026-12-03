@@ -2,7 +2,7 @@
 
 ## What is a UPS and Why Am I Using It?
 
-A UPS (Uninterruptible Power Supply) is a battery backup device that keeps equipment running during a power outage. When the mains power cuts, the UPS switches to battery instantly — giving connected devices time to either keep running or shut down cleanly without data loss.
+A UPS (Uninterruptible Power Supply) is a battery backup device that keeps equipment running during a power outage. When the main power cuts, the UPS switches to battery instantly — giving connected devices time to either keep running or shut down cleanly without data loss.
 
 For this project, the UPS protects my Proxmox node from sudden power cuts which are common in Nairobi. A sudden power loss to a running server can corrupt the filesystem, damage virtual machines, and lose unsaved data. The UPS prevents all of that.
 
